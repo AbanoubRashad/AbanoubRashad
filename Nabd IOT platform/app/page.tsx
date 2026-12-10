@@ -45,7 +45,7 @@ function NodeIllustration() {
       <rect x="20" y="30" width="480" height="240" rx="18" fill="#0D1218" stroke="#2A3646" />
       <rect x="60" y="70" width="210" height="120" rx="8" fill="#13324A" stroke="#1E4D6E" />
       <rect x="84" y="94" width="72" height="72" rx="4" fill="#1C232D" stroke="#3B4A5C" />
-      <text x="120" y="135" textAnchor="middle" fontFamily="IBM Plex Mono, monospace" fontSize="11" fill="#93A3B5">ESP32-S3</text>
+      <text x="120" y="135" textAnchor="middle" style={{ fontFamily: "var(--font-mono)" }} fontSize="11" fill="#93A3B5">ESP32-S3</text>
       <rect x="176" y="98" width="72" height="44" rx="3" fill="#05090D" stroke="#3B4A5C" />
       <polyline className="trace" points="182,130 192,124 200,127 208,112 216,118 224,108 232,114 242,104" fill="none" stroke="#3DDC97" strokeWidth="2" />
       <circle cx="250" cy="174" r="4" fill="#3DDC97" />
@@ -55,9 +55,9 @@ function NodeIllustration() {
         ))}
       </g>
       <rect x="318" y="76" width="140" height="58" rx="6" fill="#1D3B2E" stroke="#2C5A45" />
-      <text x="388" y="110" textAnchor="middle" fontFamily="IBM Plex Mono, monospace" fontSize="12" fill="#B9F0D6">INA219</text>
+      <text x="388" y="110" textAnchor="middle" style={{ fontFamily: "var(--font-mono)" }} fontSize="12" fill="#B9F0D6">INA219</text>
       <rect x="318" y="152" width="140" height="58" rx="6" fill="#3A2A14" stroke="#5A4220" />
-      <text x="388" y="186" textAnchor="middle" fontFamily="IBM Plex Mono, monospace" fontSize="12" fill="#F7D9A6">SHT31 · relay</text>
+      <text x="388" y="186" textAnchor="middle" style={{ fontFamily: "var(--font-mono)" }} fontSize="12" fill="#F7D9A6">SHT31 · relay</text>
       <path d="M270 110 C 295 110, 295 105, 318 105" fill="none" stroke="#6CB4FF" strokeWidth="2" />
       <path d="M270 150 C 295 150, 295 181, 318 181" fill="none" stroke="#F5B13D" strokeWidth="2" />
       <path d="M120 270 C 120 290, 60 290, 40 296" fill="none" stroke="#93A3B5" strokeWidth="3" strokeLinecap="round" />
